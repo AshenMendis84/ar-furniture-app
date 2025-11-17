@@ -31,7 +31,7 @@ const ARViewer = () => {
     // Load Model
     const loader = new GLTFLoader();
     let model;
-    loader.load("/models/chair.glb", (gltf) => {
+    loader.load("/models/alex_ikea.glb", (gltf) => {
       model = gltf.scene;
       model.visible = false;
       model.scale.set(0.5, 0.5, 0.5);
